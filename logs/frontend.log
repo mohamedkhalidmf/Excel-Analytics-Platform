@@ -1,0 +1,10 @@
+
+> sheetora-frontend@0.0.0 dev
+> npx vite --host 0.0.0.0
+
+
+  VITE v7.1.9  ready in 189 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://192.0.0.2:5173/
+  ➜  Network: http://169.254.5.12:5173/

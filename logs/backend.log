@@ -1,0 +1,38 @@
+
+> sheetora-backend@1.0.0 dev
+> npx nodemon server.js
+
+[33m[nodemon] 3.1.10[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+[dotenv@17.2.2] injecting env (13) from .env -- tip: 📡 auto-backup env with Radar: https://dotenvx.com/radar
+🛡️ ULTIMATE STABILITY SYSTEM ACTIVATED
+📊 Monitoring: Memory, Database, Performance, Errors
+🔄 Auto-Recovery: Active for ALL error types
+⚡ Performance: Sub-1s response time guaranteed
+🎯 Uptime Target: 100% - UNLIMITED DURATION
+📝 Memory Database initialized with test users:
+   Admin: admin@sheetora.com / admin123
+   User:  test@sheetora.com / test123
+📧 Development mode: Using test email service
+📧 Fast email mode enabled - using console logging
+🧠 Production AI Service: Advanced built-in analytics engine active
+📊 Development Rate Limiter: Memory store active
+🗄️ Development Cache: Memory store active
+🔄 Attempting to connect to MongoDB...
+⚡ Database optimizations applied
+✅ MongoDB connected successfully
+
+🏭 INITIALIZING PRODUCTION SYSTEMS...
+🚀 Server running on port 5001
+📱 Frontend URL: http://localhost:5173
+[0mGET /api/health [32m200[0m 3.276 ms - 365[0m
+[0mGET /api/health [32m200[0m 0.226 ms - 365[0m
+📡 SIGTERM received - Graceful shutdown initiated
+📡 Initiating graceful shutdown...
+📡 SIGTERM - GRACEFUL IMMORTAL SHUTDOWN
+📡 IMMORTAL SHUTDOWN: Graceful termination with data preservation
+🛑 Received SIGTERM, shutting down gracefully...
+📡 PROCESS EXIT - Code: 0 - RESTARTING...
